@@ -1,0 +1,10 @@
+# --- Para Importação de Dados ---
+pandas
+sqlalchemy
+psycopg2-binary
+python-dotenv
+
+# --- Para a API (Backend) ---
+fastapi
+uvicorn[standard]
+asyncpg
